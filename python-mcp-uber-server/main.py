@@ -142,4 +142,5 @@ def search_method_mapping(query: str, top_k: int = 5) -> dict:
 
 # ── Entry point ───────────────────────────────────────────────────────────────
 if __name__ == "__main__":
+    print("Starting Uber MCP Server...")
     mcp.run()  # STDIO transport — Claude Code/Desktop connects here
