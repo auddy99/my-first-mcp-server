@@ -1,0 +1,3 @@
+[submodule "my-first-mcp-server"]
+	path = my-first-mcp-server
+	url = https://github.com/auddy99/my-first-mcp-server.git
